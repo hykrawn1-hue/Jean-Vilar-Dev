@@ -1,0 +1,41 @@
+body {
+    margin:0;
+    font-family: "Poppins", sans-serif;
+    background: #f4f6f9;
+    color:"333"
+}
+
+header{
+    background:  linear-gradient(135.deg);
+
+
+}
+
+
+main {
+    text-align: center;
+    padding: 2rem;
+
+
+}
+
+
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem 0;
+
+}
+
+footer{
+    margin-top: 3rem;
+    text-align: center;
+    padding: 1.5rem;
+    background: 222;
+    color: #bbb;
+    font-size: 0.9rem;
+
+}
